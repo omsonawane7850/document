@@ -1,0 +1,22 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+.bg {
+  height: 50vh;
+  width: 50%;
+  background-image: url("./40+ Trou noir Wallpapers _ Free download _ Full HD Link Below 👇.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+h1 {
+  color: white;
+}
